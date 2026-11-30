@@ -15,9 +15,47 @@
     "email": "mail@isparmo.com",
     "affiliateNote": "Dapatkan komisi affiliate menarik untuk setiap penjualan produk ISPARMO melalui platform Lynk.id."
   },
-  "totalProducts": 7,
-  "lastUpdated": "2026-11-29 21:34:48 UTC",
+  "totalProducts": 9,
+  "lastUpdated": "2026-11-30 11:09:23 UTC",
   "products": [
+    {
+      "id": "6lg2won3pjl1",
+      "title": "Paket Lengkap Worksheet & LKPD Kelas 1 SD Kurikulum Merdeka (3-in-1) + Kunci Jawaban",
+      "category": "lainnya",
+      "price": "IDR 35,000",
+      "priceNumeric": 35000,
+      "url": "https://lynk.id/kangmasis/6lg2won3pjl1",
+      "image": "https://cdn.lynkid.my.id/products/30-11-2026/1796024621567_9262187.webp",
+      "description": "Produk digital resmi dari Toko Online ISPARMO. Beli dan akses instan sekarang melalui Lynk.id.",
+      "badge": "Produk Baru",
+      "featured": false,
+      "tags": [
+        "LAINNYA",
+        "AI",
+        "Digital"
+      ],
+      "affiliateUrl": "https://lynk.id/kangmasis/6lg2won3pjl1?aff=1",
+      "lastSynced": "2026-11-30T11:09:23.124684+00:00"
+    },
+    {
+      "id": "9v3e72j46p2m",
+      "title": "GRATIS! Worksheet LKPD Kelas 1 SD Kurikulum Merdeka - Matematika, B. Indonesia & PPKn",
+      "category": "lainnya",
+      "price": "Cek Harga di Lynk.id",
+      "priceNumeric": 0,
+      "url": "https://lynk.id/kangmasis/9v3e72j46p2m",
+      "image": "https://cdn.lynkid.my.id/products/30-11-2026/1796030731109_7146761.webp",
+      "description": "Produk digital resmi dari Toko Online ISPARMO. Beli dan akses instan sekarang melalui Lynk.id.",
+      "badge": "Produk Baru",
+      "featured": false,
+      "tags": [
+        "LAINNYA",
+        "AI",
+        "Digital"
+      ],
+      "affiliateUrl": "https://lynk.id/kangmasis/9v3e72j46p2m?aff=1",
+      "lastSynced": "2026-11-30T11:09:23.124741+00:00"
+    },
     {
       "id": "x711j36d856x",
       "title": "Ebook Panduan Sistem Marketing AI UMKM: Dari Foto HP ke Mesin Penjualan",
@@ -36,7 +74,7 @@
         "Penjualan Otomatis"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/x711j36d856x?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.615965+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124773+00:00"
     },
     {
       "id": "xq91xyr80x0k",
@@ -56,7 +94,7 @@
         "E-Commerce"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/xq91xyr80x0k?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616012+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124795+00:00"
     },
     {
       "id": "lp5vl38ln7qe",
@@ -76,7 +114,7 @@
         "No-Code"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/lp5vl38ln7qe?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616046+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124822+00:00"
     },
     {
       "id": "o25erzp0d5p9",
@@ -96,7 +134,7 @@
         "Modul Ajar"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/o25erzp0d5p9?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616074+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124843+00:00"
     },
     {
       "id": "6xe7zvl66vo7",
@@ -116,7 +154,7 @@
         "Generator Web"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/6xe7zvl66vo7?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616104+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124864+00:00"
     },
     {
       "id": "620p64yexwee",
@@ -136,7 +174,7 @@
         "Keyword AI"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/620p64yexwee?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616129+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124885+00:00"
     },
     {
       "id": "y6bVlZB",
@@ -156,7 +194,7 @@
         "Studi Kasus"
       ],
       "affiliateUrl": "https://lynk.id/kangmasis/y6bVlZB?aff=1",
-      "lastSynced": "2026-11-29T21:34:48.616156+00:00"
+      "lastSynced": "2026-11-30T11:09:23.124909+00:00"
     }
   ]
 }
